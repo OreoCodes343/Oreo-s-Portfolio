@@ -4,6 +4,7 @@ const projects = [
     description:
       "A STEM-themed guessing game featuring hints, limited attempts, and educational challenges designed to make learning more engaging.",
     image: "/projects/project1.png",
+        link: "https://flutterguessword.netlify.app",
     tags: ["JavaScript", "Game", "STEM"],
   },
   {
@@ -11,6 +12,7 @@ const projects = [
     description:
       "A modern real-estate website concept focused on trust, relationships, and helping customers find their ideal home.",
     image: "/projects/project4.png",
+    link: "https://dreamhomesinc.netlify.app/",
     tags: ["React", "Business", "UI Design"],
   },
   {
@@ -18,8 +20,31 @@ const projects = [
     description:
       "An interactive science quiz with engaging questions, polished styling, and a user-friendly experience.",
     image: "/projects/project3.png",
+        link: "https://luxury-crumble-c536c5.netlify.app",
     tags: ["Quiz", "CSS", "Science"],
   },
+  {
+    title: "To-Do App",
+    description:
+      "A simple yet effective to-do list application with a clean interface and seamless task management.",
+    image: "/projects/project5.png",
+    link: "https://to-do-app-bay-delta.vercel.app/",
+    tags: ["React", "Task management", "JavaScript"],
+  },
+   {
+    title: "Quiz Library",
+    description: "A comprehensive library of interactive quizzes across various subjects.",
+    image: "/projects/project6.png",
+    link: "https://quiz-library-flax.vercel.app/",
+    tags: ["Quiz", "Education", "JavaScript"],
+  },
+  {
+    title:"Weather Bird",
+    description:"A simple weather application that provides real-time forecasts and conditions.",
+    image:"/projects/project7.png",
+    link:"https://weather-bird-self.vercel.app/",
+    tags:["Weather", "JavaScript", "API"],
+  }
 ];
 
 export const Projects = () => {
@@ -77,6 +102,18 @@ export const Projects = () => {
 
                 <p className="text-muted-foreground leading-relaxed">
                   {project.description}
+                </p>
+
+                {/*Link to project*/}
+                <p className="text-muted-foreground leading-relaxed">
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:underline"
+                  >
+                    View Project
+                  </a>
                 </p>
 
                 {/* Tags */}
